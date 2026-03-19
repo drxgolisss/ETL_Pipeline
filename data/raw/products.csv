@@ -1,0 +1,7 @@
+product_id,product_name,category
+PROD001,Acoustic Guitar,Instruments
+PROD002,Electric Guitar,Instruments
+PROD003,Drum Sticks,Accessories
+PROD004,Guitar Strings,Accessories
+PROD005,Microphone,Equipment
+PROD006,Keyboard,Instruments
